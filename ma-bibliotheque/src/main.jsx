@@ -10,6 +10,3 @@ createRoot(document.getElementById('root')).render(
 )
 
 
-createRoot(document.getElementById('pied')).render(
-    <p>Je suis affiché dans une autre div</p>
-)
