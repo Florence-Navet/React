@@ -1,13 +1,13 @@
 
 
-function Livre({title, author, year}){
+function Book({title, author, status}){
     return (
         <article>
             <h2>{title}</h2>
             <p>{author}</p>
-            <p>{year}</p>
+            <p>{status}</p>
         </article>
     )
 }
 
-export default Livre;
+export default Book;
