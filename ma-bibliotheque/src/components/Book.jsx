@@ -1,11 +1,12 @@
 
 
 function Book({title, author, status}){
+    const classes = {"Lu": "lu", "En cours": "en-cours", "À lire": "a-lire"}
     return (
         <article>
             <h2>{title}</h2>
             <p>{author}</p>
-            <p>{status}</p>
+            <span className={"badge " + classes[status]}>{status}</span>
         </article>
     )
 }

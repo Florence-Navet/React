@@ -1,0 +1,16 @@
+.badge {
+    padding: 4px 10px;
+    border-radius: 4px;
+    background: lightgray;
+}
+
+.lu {
+    background: lightgreen;
+}
+.en-cours {
+    background: orange;
+}
+
+.a-lire {
+    background: cadetblue;
+}
