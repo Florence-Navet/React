@@ -7,7 +7,7 @@ function Book({title, author, status, onMarkAsRead}){
             <h2>{title}</h2>
             <p>{author}</p>
             <span className={"badge " + classes[status]}>{status}</span>
-            <button onClick={onMarkAsRead}>MarkAsRead</button>
+            <button onClick={onMarkAsRead}>C'est lu</button>
         </article>
     )
 }
